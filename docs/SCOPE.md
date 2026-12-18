@@ -4,9 +4,11 @@
 
 | Component | Notes |
 |---|---|
-| Seat / entitlement validation flow | The primary question for this engagement |
+| Seat / entitlement validation flow | TASK-01 — the primary commercial question |
 | Local licence state storage | How the client persists and re-validates entitlement |
 | Client integrity checks | Self-signature, debugger attachment, tamper signals |
+| Remote instruction handling | Backend-issued commands, opcode dispatch, config-driven behaviour — TASK-02 |
+| Destructive capability review | Any path that deletes user data, installs payloads, or loads remote code — TASK-02 |
 | Update path | How the client replaces its own artifacts |
 
 ## Out of scope
